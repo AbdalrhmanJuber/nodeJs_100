@@ -1,0 +1,24 @@
+
+datasource db {
+  provider = "postgresql"
+  url      = "postgresql://postgres:admin@localhost:5432/mydb?schema=public"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+// q54
+// model User {
+//   id    Int    @id @default(autoincrement())
+//   email String @unique
+//    @@map("users")
+// }
+// q56
+model User {
+  id       Int     @id @default(autoincrement())
+  email    String  @unique
+  verified Boolean @default(false)
+  @@map("users")
+
+}
+

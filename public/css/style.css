@@ -1,0 +1,14 @@
+:root {
+  --primary-red: red;
+} 
+body {
+  color: var(--primary-red);
+}
+
+h1 {
+  color: var(--primary-red);
+}
+
+
+
+
